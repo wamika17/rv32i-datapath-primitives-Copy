@@ -1,0 +1,97 @@
+$date
+	Tue Dec 01 19:01:04 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_mux4 $end
+$var wire 5 ! y5 [4:0] $end
+$var wire 32 " y32 [31:0] $end
+$var reg 32 # a32 [31:0] $end
+$var reg 5 $ a5 [4:0] $end
+$var reg 32 % b32 [31:0] $end
+$var reg 5 & b5 [4:0] $end
+$var reg 32 ' c32 [31:0] $end
+$var reg 5 ( c5 [4:0] $end
+$var reg 32 ) d32 [31:0] $end
+$var reg 5 * d5 [4:0] $end
+$var reg 2 + sel [1:0] $end
+$scope module m1 $end
+$var wire 5 , a [4:0] $end
+$var wire 5 - b [4:0] $end
+$var wire 5 . c [4:0] $end
+$var wire 5 / d [4:0] $end
+$var wire 2 0 sel [1:0] $end
+$var parameter 32 1 WIDTH $end
+$var reg 5 2 y [4:0] $end
+$upscope $end
+$scope module m2 $end
+$var wire 32 3 a [31:0] $end
+$var wire 32 4 b [31:0] $end
+$var wire 32 5 c [31:0] $end
+$var wire 32 6 d [31:0] $end
+$var wire 2 7 sel [1:0] $end
+$var parameter 32 8 WIDTH $end
+$var reg 32 9 y [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100000 8
+b101 1
+$end
+#0
+$dumpvars
+b10001000100010001000100010001 9
+b0 7
+b1000100010001000100010001000100 6
+b110011001100110011001100110011 5
+b100010001000100010001000100010 4
+b10001000100010001000100010001 3
+b1 2
+b0 0
+b1000 /
+b100 .
+b10 -
+b1 ,
+b0 +
+b1000 *
+b1000100010001000100010001000100 )
+b100 (
+b110011001100110011001100110011 '
+b10 &
+b100010001000100010001000100010 %
+b1 $
+b10001000100010001000100010001 #
+b10001000100010001000100010001 "
+b1 !
+$end
+#10000
+b10 !
+b10 2
+b100010001000100010001000100010 "
+b100010001000100010001000100010 9
+b1 +
+b1 0
+b1 7
+#20000
+b100 !
+b100 2
+b110011001100110011001100110011 "
+b110011001100110011001100110011 9
+b10 +
+b10 0
+b10 7
+#30000
+b1000 !
+b1000 2
+b1000100010001000100010001000100 "
+b1000100010001000100010001000100 9
+b11 +
+b11 0
+b11 7
+#40000

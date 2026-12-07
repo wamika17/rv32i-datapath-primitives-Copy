@@ -1,0 +1,61 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_00000243f8178fc0 .scope module, "tb_adder" "tb_adder" 2 4;
+ .timescale -9 -12;
+v00000243f8179e50_0 .var "a", 31 0;
+v00000243f8179ef0_0 .var "b", 31 0;
+v00000243f8176900_0 .net "sum", 31 0, L_00000243f81769a0;  1 drivers
+S_00000243f8179cc0 .scope module, "uut" "adder" 2 9, 3 2 0, S_00000243f8178fc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 32 "a";
+    .port_info 1 /INPUT 32 "b";
+    .port_info 2 /OUTPUT 32 "sum";
+v00000243f81770d0_0 .net "a", 31 0, v00000243f8179e50_0;  1 drivers
+v00000243f817bf40_0 .net "b", 31 0, v00000243f8179ef0_0;  1 drivers
+v00000243f8179150_0 .net "sum", 31 0, L_00000243f81769a0;  alias, 1 drivers
+L_00000243f81769a0 .arith/sum 32, v00000243f8179e50_0, v00000243f8179ef0_0;
+    .scope S_00000243f8178fc0;
+T_0 ;
+    %vpi_call 2 17 "$dumpfile", "Simulations/adder.vcd" {0 0 0};
+    %vpi_call 2 18 "$dumpvars", 32'sb00000000000000000000000000000000, S_00000243f8178fc0 {0 0 0};
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v00000243f8179e50_0, 0, 32;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v00000243f8179ef0_0, 0, 32;
+    %delay 10000, 0;
+    %pushi/vec4 5, 0, 32;
+    %store/vec4 v00000243f8179e50_0, 0, 32;
+    %pushi/vec4 3, 0, 32;
+    %store/vec4 v00000243f8179ef0_0, 0, 32;
+    %delay 10000, 0;
+    %pushi/vec4 4294967295, 0, 32;
+    %store/vec4 v00000243f8179e50_0, 0, 32;
+    %pushi/vec4 1, 0, 32;
+    %store/vec4 v00000243f8179ef0_0, 0, 32;
+    %delay 10000, 0;
+    %pushi/vec4 64, 0, 32;
+    %store/vec4 v00000243f8179e50_0, 0, 32;
+    %pushi/vec4 4294967264, 0, 32;
+    %store/vec4 v00000243f8179ef0_0, 0, 32;
+    %delay 10000, 0;
+    %vpi_call 2 36 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+    .scope S_00000243f8178fc0;
+T_1 ;
+    %vpi_call 2 41 "$monitor", "Time=%0t A=%h B=%h SUM=%h", $time, v00000243f8179e50_0, v00000243f8179ef0_0, v00000243f8176900_0 {0 0 0};
+    %end;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "TBs/tb_adder.v";
+    "Verilog/adder.v";

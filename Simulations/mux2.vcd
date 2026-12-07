@@ -1,0 +1,61 @@
+$date
+	Tue Dec 01 18:58:29 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_mux2 $end
+$var wire 5 ! y5 [4:0] $end
+$var wire 32 " y32 [31:0] $end
+$var reg 32 # a32 [31:0] $end
+$var reg 5 $ a5 [4:0] $end
+$var reg 32 % b32 [31:0] $end
+$var reg 5 & b5 [4:0] $end
+$var reg 1 ' sel $end
+$scope module m1 $end
+$var wire 5 ( a [4:0] $end
+$var wire 5 ) b [4:0] $end
+$var wire 1 ' sel $end
+$var wire 5 * y [4:0] $end
+$var parameter 32 + WIDTH $end
+$upscope $end
+$scope module m2 $end
+$var wire 32 , a [31:0] $end
+$var wire 32 - b [31:0] $end
+$var wire 1 ' sel $end
+$var wire 32 . y [31:0] $end
+$var parameter 32 / WIDTH $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100000 /
+b101 +
+$end
+#0
+$dumpvars
+b10101010101010101010101010101010 .
+b1010101010101010101010101010101 -
+b10101010101010101010101010101010 ,
+b10101 *
+b1010 )
+b10101 (
+0'
+b1010 &
+b1010101010101010101010101010101 %
+b10101 $
+b10101010101010101010101010101010 #
+b10101010101010101010101010101010 "
+b10101 !
+$end
+#10000
+b1010 !
+b1010 *
+b1010101010101010101010101010101 "
+b1010101010101010101010101010101 .
+1'
+#20000

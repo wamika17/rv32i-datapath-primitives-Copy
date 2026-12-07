@@ -1,0 +1,149 @@
+$date
+	Sun Dec 06 22:32:31 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_regfile $end
+$var wire 32 ! rs2_data [31:0] $end
+$var wire 32 " rs1_data [31:0] $end
+$var reg 1 # clk $end
+$var reg 5 $ rd_addr [4:0] $end
+$var reg 32 % rd_data [31:0] $end
+$var reg 1 & reg_write $end
+$var reg 5 ' rs1_addr [4:0] $end
+$var reg 5 ( rs2_addr [4:0] $end
+$var reg 1 ) rst $end
+$scope module uut $end
+$var wire 1 # clk $end
+$var wire 5 * rd_addr [4:0] $end
+$var wire 32 + rd_data [31:0] $end
+$var wire 1 & reg_write $end
+$var wire 5 , rs1_addr [4:0] $end
+$var wire 5 - rs2_addr [4:0] $end
+$var wire 1 ) rst $end
+$var reg 32 . rs1_data [31:0] $end
+$var reg 32 / rs2_data [31:0] $end
+$var integer 32 0 i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx 0
+b0 /
+b0 .
+b0 -
+b0 ,
+b0 +
+b0 *
+0)
+b0 (
+b0 '
+0&
+b0 %
+b0 $
+0#
+b0 "
+b0 !
+$end
+#2000
+1)
+#5000
+b100000 0
+1#
+#10000
+0#
+#12000
+0)
+#15000
+1#
+#20000
+b10010001101000101011001111000 %
+b10010001101000101011001111000 +
+b101 $
+b101 *
+1&
+0#
+#25000
+1#
+#26000
+b10010001101000101011001111000 "
+b10010001101000101011001111000 .
+b101 '
+b101 ,
+0&
+#30000
+b10101011110011011110111100010010 %
+b10101011110011011110111100010010 +
+b110 $
+b110 *
+1&
+0#
+#35000
+1#
+#36000
+b10101011110011011110111100010010 !
+b10101011110011011110111100010010 /
+b110 (
+b110 -
+0&
+#40000
+b11111111111111111111111111111111 %
+b11111111111111111111111111111111 +
+b0 $
+b0 *
+1&
+0#
+#45000
+1#
+#46000
+b0 !
+b0 /
+b0 "
+b0 .
+b0 (
+b0 -
+b0 '
+b0 ,
+0&
+#50000
+b10010001101000101011001111000 "
+b10010001101000101011001111000 .
+1&
+b11011110101011011011111011101111 %
+b11011110101011011011111011101111 +
+b101 $
+b101 *
+b101 '
+b101 ,
+0#
+#55000
+b11011110101011011011111011101111 "
+b11011110101011011011111011101111 .
+1#
+#56000
+0&
+#60000
+0#
+#65000
+1#
+#70000
+1)
+0#
+#75000
+b0 "
+b0 .
+b100000 0
+1#
+#76000
+b110 (
+b110 -
+0)
+#77000
