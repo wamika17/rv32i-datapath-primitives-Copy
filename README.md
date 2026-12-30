@@ -1,71 +1,68 @@
-# RV32I Datapath Primitives
+# RV32I Processor Design and Verification
 
-A hands-on implementation of fundamental datapath components of a 32-bit RISC-V processor using Verilog HDL.
+A Verilog-based implementation of an RV32I processor, developed as part of a hands-on exploration of RISC-V architecture, RTL design, and digital hardware verification.
 
-This repository documents my learning and implementation journey through RTL design, combinational logic, sequential circuits, and functional verification as part of the RISE Fellowship – Cohort 3.
+## Overview
 
-## Project Overview
+This repository contains RTL implementations of fundamental processor building blocks and an integrated RV32I processor. The project covers datapath components, control logic, instruction execution, memory interfacing, and simulation-based verification.
 
-The project focuses on designing and verifying individual hardware components required in a basic RV32I processor datapath.
+## Architecture and Implementation
 
-### Modules Implemented
+The project includes:
 
-| Module | Description |
-|---|---|
-| Adder | 32-bit combinational adder |
-| ALU | Arithmetic and logical operations |
-| MUX2 | Parameterised 2-input multiplexer |
-| MUX4 | Parameterised 4-input multiplexer |
-| PC Register | 32-bit program counter register |
-| Register File | 32 × 32-bit register file with two read ports |
-| Immediate Generator | Extraction and sign extension of RISC-V immediate formats |
-| Instruction Memory | Read-only instruction memory |
-| Data Memory | Byte-enabled data memory |
+- **Datapath Components:** Adders, multiplexers, program counter, and immediate generator.
+- **Control Logic:** Main control unit, ALU decoder, branch unit, and next-PC logic.
+- **Execution and Memory:** ALU operations, load/store handling, register file, instruction memory, and data memory.
+- **Processor Integration:** Integration of the processor datapath and control components into an RV32I core.
 
-## Tools and Technologies
+## Verification and Simulation
 
-- Verilog HDL
-- Icarus Verilog – RTL compilation and simulation
-- GTKWave – waveform analysis
-- Visual Studio Code – development environment
-
-## Verification Approach
-
-Each module is accompanied by a testbench to verify its functionality.
+RTL modules and processor functionality are tested using Verilog testbenches and simulation tools.
 
 Verification includes:
-- Directed test vectors
-- Boundary-value testing
-- Combinational and sequential behaviour
-- Byte-enabled memory operations
-- Simulation output analysis
-- Waveform inspection using GTKWave
+- Individual module-level testbenches.
+- Control and datapath functionality checks.
+- Processor-level execution tests.
+- Register and memory result validation.
+
+### Tools Used
+
+- Verilog HDL
+- Icarus Verilog
+- GTKWave
+- Verilator
+- Yosys
 
 ## Repository Structure
 
-- `rtl/` – Verilog hardware descriptions
-- `testbenches/` – Module-specific testbenches
-- `waveforms/` – Simulation waveform screenshots
-- `simulations/` – Simulation evidence
-- `documentation/` – Design explanations and learning notes
-- `programs/` – Instruction memory test programs
+```text
+.
+├── Verilog/
+├── TBs/
+├── Simulations/
+├── RV32I-Processor/
+│   ├── rtl/
+│   │   ├── control/
+│   │   └── core/
+│   ├── testbenches/
+│   │   ├── control/
+│   │   └── core/
+│   └── programs/
+└── README.md
+```
 
-## Learning Outcomes
+## Current Status
 
-Through this implementation, I explored:
+- Datapath building blocks implemented.
+- Processor control modules implemented and tested.
+- RV32I processor integration completed.
+- Multiple instruction programs simulated.
+- Self-checking processor testbench developed.
 
-- Combinational and sequential RTL design
-- Arithmetic and logical operations in hardware
-- Parameterised Verilog modules
-- Register file architecture
-- RISC-V instruction formats and immediate generation
-- Memory addressing and byte-enable logic
-- Testbench development and waveform-based debugging
+## Author
 
-## Future Scope
+**Wamika Varada**  
+Electronics and Communication Engineering  
+Dayananda Sagar College of Engineering, Bengaluru
 
-This repository serves as a foundation for exploring a complete RV32I processor datapath, including instruction decoding, control logic, and processor integration.
-
----
-
-**Learning by designing, simulating, debugging, and understanding digital hardware.**
+[GitHub Profile](https://github.com/wamika17)
